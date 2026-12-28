@@ -1,0 +1,1267 @@
+[
+  {
+    "country": "AD",
+    "ipv4": 58,
+    "ipv6": 116
+  },
+  {
+    "country": "AE",
+    "ipv4": 872,
+    "ipv6": 763
+  },
+  {
+    "country": "AF",
+    "ipv4": 191,
+    "ipv6": 76
+  },
+  {
+    "country": "AG",
+    "ipv4": 31,
+    "ipv6": 42
+  },
+  {
+    "country": "AI",
+    "ipv4": 14,
+    "ipv6": 40
+  },
+  {
+    "country": "AL",
+    "ipv4": 363,
+    "ipv6": 171
+  },
+  {
+    "country": "AM",
+    "ipv4": 282,
+    "ipv6": 107
+  },
+  {
+    "country": "AO",
+    "ipv4": 207,
+    "ipv6": 165
+  },
+  {
+    "country": "AQ",
+    "ipv4": 20,
+    "ipv6": 145
+  },
+  {
+    "country": "AR",
+    "ipv4": 2626,
+    "ipv6": 1239
+  },
+  {
+    "country": "AS",
+    "ipv4": 13,
+    "ipv6": 40
+  },
+  {
+    "country": "AT",
+    "ipv4": 2616,
+    "ipv6": 1418
+  },
+  {
+    "country": "AU",
+    "ipv4": 7323,
+    "ipv6": 3997
+  },
+  {
+    "country": "AW",
+    "ipv4": 58,
+    "ipv6": 43
+  },
+  {
+    "country": "AX",
+    "ipv4": 12,
+    "ipv6": 45
+  },
+  {
+    "country": "AZ",
+    "ipv4": 449,
+    "ipv6": 155
+  },
+  {
+    "country": "BA",
+    "ipv4": 251,
+    "ipv6": 604
+  },
+  {
+    "country": "BB",
+    "ipv4": 145,
+    "ipv6": 51
+  },
+  {
+    "country": "BD",
+    "ipv4": 2340,
+    "ipv6": 1127
+  },
+  {
+    "country": "BE",
+    "ipv4": 2215,
+    "ipv6": 986
+  },
+  {
+    "country": "BF",
+    "ipv4": 60,
+    "ipv6": 64
+  },
+  {
+    "country": "BG",
+    "ipv4": 1890,
+    "ipv6": 632
+  },
+  {
+    "country": "BH",
+    "ipv4": 108,
+    "ipv6": 148
+  },
+  {
+    "country": "BI",
+    "ipv4": 20,
+    "ipv6": 45
+  },
+  {
+    "country": "BJ",
+    "ipv4": 73,
+    "ipv6": 55
+  },
+  {
+    "country": "BL",
+    "ipv4": 8,
+    "ipv6": 39
+  },
+  {
+    "country": "BM",
+    "ipv4": 55,
+    "ipv6": 47
+  },
+  {
+    "country": "BN",
+    "ipv4": 48,
+    "ipv6": 59
+  },
+  {
+    "country": "BO",
+    "ipv4": 202,
+    "ipv6": 209
+  },
+  {
+    "country": "BQ",
+    "ipv4": 14,
+    "ipv6": 39
+  },
+  {
+    "country": "BR",
+    "ipv4": 9251,
+    "ipv6": 13851
+  },
+  {
+    "country": "BS",
+    "ipv4": 54,
+    "ipv6": 56
+  },
+  {
+    "country": "BT",
+    "ipv4": 69,
+    "ipv6": 74
+  },
+  {
+    "country": "BV",
+    "ipv4": 3,
+    "ipv6": 18
+  },
+  {
+    "country": "BW",
+    "ipv4": 76,
+    "ipv6": 58
+  },
+  {
+    "country": "BY",
+    "ipv4": 371,
+    "ipv6": 148
+  },
+  {
+    "country": "BZ",
+    "ipv4": 93,
+    "ipv6": 68
+  },
+  {
+    "country": "CA",
+    "ipv4": 8464,
+    "ipv6": 6587
+  },
+  {
+    "country": "CC",
+    "ipv4": 2,
+    "ipv6": 22
+  },
+  {
+    "country": "CD",
+    "ipv4": 160,
+    "ipv6": 98
+  },
+  {
+    "country": "CF",
+    "ipv4": 12,
+    "ipv6": 52
+  },
+  {
+    "country": "CG",
+    "ipv4": 38,
+    "ipv6": 55
+  },
+  {
+    "country": "CH",
+    "ipv4": 3648,
+    "ipv6": 5504
+  },
+  {
+    "country": "CI",
+    "ipv4": 110,
+    "ipv6": 93
+  },
+  {
+    "country": "CK",
+    "ipv4": 7,
+    "ipv6": 36
+  },
+  {
+    "country": "CL",
+    "ipv4": 1046,
+    "ipv6": 562
+  },
+  {
+    "country": "CM",
+    "ipv4": 107,
+    "ipv6": 78
+  },
+  {
+    "country": "CN",
+    "ipv4": 4762,
+    "ipv6": 4139
+  },
+  {
+    "country": "CO",
+    "ipv4": 2302,
+    "ipv6": 1510
+  },
+  {
+    "country": "CR",
+    "ipv4": 413,
+    "ipv6": 226
+  },
+  {
+    "country": "CS",
+    "ipv4": 32,
+    "ipv6": 0
+  },
+  {
+    "country": "CU",
+    "ipv4": 30,
+    "ipv6": 72
+  },
+  {
+    "country": "CV",
+    "ipv4": 35,
+    "ipv6": 46
+  },
+  {
+    "country": "CW",
+    "ipv4": 69,
+    "ipv6": 50
+  },
+  {
+    "country": "CX",
+    "ipv4": 2,
+    "ipv6": 24
+  },
+  {
+    "country": "CY",
+    "ipv4": 482,
+    "ipv6": 155
+  },
+  {
+    "country": "CZ",
+    "ipv4": 2193,
+    "ipv6": 4359
+  },
+  {
+    "country": "DE",
+    "ipv4": 20067,
+    "ipv6": 60799
+  },
+  {
+    "country": "DJ",
+    "ipv4": 36,
+    "ipv6": 52
+  },
+  {
+    "country": "DK",
+    "ipv4": 1897,
+    "ipv6": 873
+  },
+  {
+    "country": "DM",
+    "ipv4": 18,
+    "ipv6": 42
+  },
+  {
+    "country": "DO",
+    "ipv4": 253,
+    "ipv6": 322
+  },
+  {
+    "country": "DZ",
+    "ipv4": 86,
+    "ipv6": 105
+  },
+  {
+    "country": "EC",
+    "ipv4": 866,
+    "ipv6": 596
+  },
+  {
+    "country": "EE",
+    "ipv4": 837,
+    "ipv6": 908
+  },
+  {
+    "country": "EG",
+    "ipv4": 732,
+    "ipv6": 126
+  },
+  {
+    "country": "EH",
+    "ipv4": 1,
+    "ipv6": 28
+  },
+  {
+    "country": "ER",
+    "ipv4": 8,
+    "ipv6": 44
+  },
+  {
+    "country": "ES",
+    "ipv4": 5867,
+    "ipv6": 2019
+  },
+  {
+    "country": "ET",
+    "ipv4": 38,
+    "ipv6": 52
+  },
+  {
+    "country": "FI",
+    "ipv4": 2765,
+    "ipv6": 44162
+  },
+  {
+    "country": "FJ",
+    "ipv4": 52,
+    "ipv6": 53
+  },
+  {
+    "country": "FK",
+    "ipv4": 7,
+    "ipv6": 38
+  },
+  {
+    "country": "FM",
+    "ipv4": 16,
+    "ipv6": 50
+  },
+  {
+    "country": "FO",
+    "ipv4": 23,
+    "ipv6": 40
+  },
+  {
+    "country": "FR",
+    "ipv4": 9246,
+    "ipv6": 6131
+  },
+  {
+    "country": "GA",
+    "ipv4": 35,
+    "ipv6": 52
+  },
+  {
+    "country": "GB",
+    "ipv4": 16852,
+    "ipv6": 14297
+  },
+  {
+    "country": "GD",
+    "ipv4": 22,
+    "ipv6": 52
+  },
+  {
+    "country": "GE",
+    "ipv4": 379,
+    "ipv6": 158
+  },
+  {
+    "country": "GF",
+    "ipv4": 37,
+    "ipv6": 46
+  },
+  {
+    "country": "GG",
+    "ipv4": 104,
+    "ipv6": 43
+  },
+  {
+    "country": "GH",
+    "ipv4": 189,
+    "ipv6": 112
+  },
+  {
+    "country": "GI",
+    "ipv4": 69,
+    "ipv6": 42
+  },
+  {
+    "country": "GL",
+    "ipv4": 59,
+    "ipv6": 73
+  },
+  {
+    "country": "GM",
+    "ipv4": 35,
+    "ipv6": 51
+  },
+  {
+    "country": "GN",
+    "ipv4": 46,
+    "ipv6": 49
+  },
+  {
+    "country": "GP",
+    "ipv4": 91,
+    "ipv6": 56
+  },
+  {
+    "country": "GQ",
+    "ipv4": 21,
+    "ipv6": 48
+  },
+  {
+    "country": "GR",
+    "ipv4": 819,
+    "ipv6": 345
+  },
+  {
+    "country": "GS",
+    "ipv4": 2,
+    "ipv6": 25
+  },
+  {
+    "country": "GT",
+    "ipv4": 552,
+    "ipv6": 193
+  },
+  {
+    "country": "GU",
+    "ipv4": 48,
+    "ipv6": 57
+  },
+  {
+    "country": "GW",
+    "ipv4": 8,
+    "ipv6": 45
+  },
+  {
+    "country": "GY",
+    "ipv4": 21,
+    "ipv6": 52
+  },
+  {
+    "country": "HK",
+    "ipv4": 6533,
+    "ipv6": 5914
+  },
+  {
+    "country": "HM",
+    "ipv4": 1,
+    "ipv6": 18
+  },
+  {
+    "country": "HN",
+    "ipv4": 548,
+    "ipv6": 147
+  },
+  {
+    "country": "HR",
+    "ipv4": 429,
+    "ipv6": 185
+  },
+  {
+    "country": "HT",
+    "ipv4": 26,
+    "ipv6": 47
+  },
+  {
+    "country": "HU",
+    "ipv4": 1163,
+    "ipv6": 379
+  },
+  {
+    "country": "ID",
+    "ipv4": 5941,
+    "ipv6": 1872
+  },
+  {
+    "country": "IE",
+    "ipv4": 1637,
+    "ipv6": 4620
+  },
+  {
+    "country": "IL",
+    "ipv4": 1254,
+    "ipv6": 481
+  },
+  {
+    "country": "IM",
+    "ipv4": 118,
+    "ipv6": 125
+  },
+  {
+    "country": "IN",
+    "ipv4": 11745,
+    "ipv6": 10145
+  },
+  {
+    "country": "IO",
+    "ipv4": 6,
+    "ipv6": 32
+  },
+  {
+    "country": "IQ",
+    "ipv4": 513,
+    "ipv6": 396
+  },
+  {
+    "country": "IR",
+    "ipv4": 2222,
+    "ipv6": 1506
+  },
+  {
+    "country": "IS",
+    "ipv4": 250,
+    "ipv6": 175
+  },
+  {
+    "country": "IT",
+    "ipv4": 5579,
+    "ipv6": 2356
+  },
+  {
+    "country": "JE",
+    "ipv4": 218,
+    "ipv6": 92
+  },
+  {
+    "country": "JM",
+    "ipv4": 84,
+    "ipv6": 66
+  },
+  {
+    "country": "JO",
+    "ipv4": 183,
+    "ipv6": 105
+  },
+  {
+    "country": "JP",
+    "ipv4": 7467,
+    "ipv6": 4018
+  },
+  {
+    "country": "KE",
+    "ipv4": 531,
+    "ipv6": 274
+  },
+  {
+    "country": "KG",
+    "ipv4": 184,
+    "ipv6": 70
+  },
+  {
+    "country": "KH",
+    "ipv4": 353,
+    "ipv6": 115
+  },
+  {
+    "country": "KI",
+    "ipv4": 18,
+    "ipv6": 59
+  },
+  {
+    "country": "KM",
+    "ipv4": 19,
+    "ipv6": 42
+  },
+  {
+    "country": "KN",
+    "ipv4": 30,
+    "ipv6": 46
+  },
+  {
+    "country": "KP",
+    "ipv4": 5,
+    "ipv6": 69
+  },
+  {
+    "country": "KR",
+    "ipv4": 3093,
+    "ipv6": 764
+  },
+  {
+    "country": "KW",
+    "ipv4": 213,
+    "ipv6": 71
+  },
+  {
+    "country": "KY",
+    "ipv4": 48,
+    "ipv6": 50
+  },
+  {
+    "country": "KZ",
+    "ipv4": 1278,
+    "ipv6": 423
+  },
+  {
+    "country": "LA",
+    "ipv4": 82,
+    "ipv6": 63
+  },
+  {
+    "country": "LB",
+    "ipv4": 346,
+    "ipv6": 114
+  },
+  {
+    "country": "LC",
+    "ipv4": 29,
+    "ipv6": 44
+  },
+  {
+    "country": "LI",
+    "ipv4": 101,
+    "ipv6": 129
+  },
+  {
+    "country": "LK",
+    "ipv4": 153,
+    "ipv6": 112
+  },
+  {
+    "country": "LR",
+    "ipv4": 31,
+    "ipv6": 67
+  },
+  {
+    "country": "LS",
+    "ipv4": 29,
+    "ipv6": 47
+  },
+  {
+    "country": "LT",
+    "ipv4": 1203,
+    "ipv6": 369
+  },
+  {
+    "country": "LU",
+    "ipv4": 615,
+    "ipv6": 582
+  },
+  {
+    "country": "LV",
+    "ipv4": 902,
+    "ipv6": 249
+  },
+  {
+    "country": "LY",
+    "ipv4": 113,
+    "ipv6": 67
+  },
+  {
+    "country": "MA",
+    "ipv4": 160,
+    "ipv6": 141
+  },
+  {
+    "country": "MC",
+    "ipv4": 63,
+    "ipv6": 43
+  },
+  {
+    "country": "MD",
+    "ipv4": 494,
+    "ipv6": 543
+  },
+  {
+    "country": "ME",
+    "ipv4": 150,
+    "ipv6": 58
+  },
+  {
+    "country": "MF",
+    "ipv4": 16,
+    "ipv6": 36
+  },
+  {
+    "country": "MG",
+    "ipv4": 81,
+    "ipv6": 55
+  },
+  {
+    "country": "MH",
+    "ipv4": 21,
+    "ipv6": 40
+  },
+  {
+    "country": "MK",
+    "ipv4": 181,
+    "ipv6": 109
+  },
+  {
+    "country": "ML",
+    "ipv4": 41,
+    "ipv6": 50
+  },
+  {
+    "country": "MM",
+    "ipv4": 308,
+    "ipv6": 151
+  },
+  {
+    "country": "MN",
+    "ipv4": 178,
+    "ipv6": 98
+  },
+  {
+    "country": "MO",
+    "ipv4": 67,
+    "ipv6": 97
+  },
+  {
+    "country": "MP",
+    "ipv4": 13,
+    "ipv6": 38
+  },
+  {
+    "country": "MQ",
+    "ipv4": 59,
+    "ipv6": 48
+  },
+  {
+    "country": "MR",
+    "ipv4": 30,
+    "ipv6": 45
+  },
+  {
+    "country": "MS",
+    "ipv4": 5,
+    "ipv6": 39
+  },
+  {
+    "country": "MT",
+    "ipv4": 185,
+    "ipv6": 71
+  },
+  {
+    "country": "MU",
+    "ipv4": 599,
+    "ipv6": 226
+  },
+  {
+    "country": "MV",
+    "ipv4": 67,
+    "ipv6": 57
+  },
+  {
+    "country": "MW",
+    "ipv4": 82,
+    "ipv6": 87
+  },
+  {
+    "country": "MX",
+    "ipv4": 3699,
+    "ipv6": 3506
+  },
+  {
+    "country": "MY",
+    "ipv4": 1442,
+    "ipv6": 769
+  },
+  {
+    "country": "MZ",
+    "ipv4": 94,
+    "ipv6": 67
+  },
+  {
+    "country": "NA",
+    "ipv4": 79,
+    "ipv6": 54
+  },
+  {
+    "country": "NC",
+    "ipv4": 55,
+    "ipv6": 73
+  },
+  {
+    "country": "NE",
+    "ipv4": 47,
+    "ipv6": 46
+  },
+  {
+    "country": "NF",
+    "ipv4": 6,
+    "ipv6": 39
+  },
+  {
+    "country": "NG",
+    "ipv4": 694,
+    "ipv6": 355
+  },
+  {
+    "country": "NI",
+    "ipv4": 118,
+    "ipv6": 57
+  },
+  {
+    "country": "NL",
+    "ipv4": 11892,
+    "ipv6": 5782
+  },
+  {
+    "country": "NO",
+    "ipv4": 1794,
+    "ipv6": 1162
+  },
+  {
+    "country": "NP",
+    "ipv4": 320,
+    "ipv6": 167
+  },
+  {
+    "country": "NR",
+    "ipv4": 12,
+    "ipv6": 39
+  },
+  {
+    "country": "NU",
+    "ipv4": 10,
+    "ipv6": 37
+  },
+  {
+    "country": "NZ",
+    "ipv4": 1750,
+    "ipv6": 987
+  },
+  {
+    "country": "OM",
+    "ipv4": 189,
+    "ipv6": 91
+  },
+  {
+    "country": "PA",
+    "ipv4": 317,
+    "ipv6": 157
+  },
+  {
+    "country": "PE",
+    "ipv4": 538,
+    "ipv6": 488
+  },
+  {
+    "country": "PF",
+    "ipv4": 37,
+    "ipv6": 67
+  },
+  {
+    "country": "PG",
+    "ipv4": 92,
+    "ipv6": 59
+  },
+  {
+    "country": "PH",
+    "ipv4": 1462,
+    "ipv6": 552
+  },
+  {
+    "country": "PK",
+    "ipv4": 1181,
+    "ipv6": 616
+  },
+  {
+    "country": "PL",
+    "ipv4": 6068,
+    "ipv6": 1689
+  },
+  {
+    "country": "PM",
+    "ipv4": 8,
+    "ipv6": 42
+  },
+  {
+    "country": "PN",
+    "ipv4": 3,
+    "ipv6": 23
+  },
+  {
+    "country": "PR",
+    "ipv4": 240,
+    "ipv6": 119
+  },
+  {
+    "country": "PS",
+    "ipv4": 259,
+    "ipv6": 69
+  },
+  {
+    "country": "PT",
+    "ipv4": 843,
+    "ipv6": 702
+  },
+  {
+    "country": "PW",
+    "ipv4": 11,
+    "ipv6": 38
+  },
+  {
+    "country": "PY",
+    "ipv4": 236,
+    "ipv6": 176
+  },
+  {
+    "country": "QA",
+    "ipv4": 114,
+    "ipv6": 116
+  },
+  {
+    "country": "RE",
+    "ipv4": 43,
+    "ipv6": 56
+  },
+  {
+    "country": "RO",
+    "ipv4": 3153,
+    "ipv6": 1766
+  },
+  {
+    "country": "RS",
+    "ipv4": 827,
+    "ipv6": 438
+  },
+  {
+    "country": "RU",
+    "ipv4": 13131,
+    "ipv6": 3478
+  },
+  {
+    "country": "RW",
+    "ipv4": 65,
+    "ipv6": 61
+  },
+  {
+    "country": "SA",
+    "ipv4": 881,
+    "ipv6": 549
+  },
+  {
+    "country": "SB",
+    "ipv4": 21,
+    "ipv6": 46
+  },
+  {
+    "country": "SC",
+    "ipv4": 1088,
+    "ipv6": 204
+  },
+  {
+    "country": "SD",
+    "ipv4": 84,
+    "ipv6": 60
+  },
+  {
+    "country": "SE",
+    "ipv4": 5063,
+    "ipv6": 4028
+  },
+  {
+    "country": "SG",
+    "ipv4": 4690,
+    "ipv6": 3594
+  },
+  {
+    "country": "SH",
+    "ipv4": 1,
+    "ipv6": 25
+  },
+  {
+    "country": "SI",
+    "ipv4": 619,
+    "ipv6": 267
+  },
+  {
+    "country": "SJ",
+    "ipv4": 2,
+    "ipv6": 25
+  },
+  {
+    "country": "SK",
+    "ipv4": 686,
+    "ipv6": 312
+  },
+  {
+    "country": "SL",
+    "ipv4": 50,
+    "ipv6": 46
+  },
+  {
+    "country": "SM",
+    "ipv4": 35,
+    "ipv6": 54
+  },
+  {
+    "country": "SN",
+    "ipv4": 55,
+    "ipv6": 59
+  },
+  {
+    "country": "SO",
+    "ipv4": 63,
+    "ipv6": 55
+  },
+  {
+    "country": "SR",
+    "ipv4": 25,
+    "ipv6": 62
+  },
+  {
+    "country": "SS",
+    "ipv4": 38,
+    "ipv6": 53
+  },
+  {
+    "country": "ST",
+    "ipv4": 9,
+    "ipv6": 38
+  },
+  {
+    "country": "SV",
+    "ipv4": 340,
+    "ipv6": 92
+  },
+  {
+    "country": "SX",
+    "ipv4": 17,
+    "ipv6": 40
+  },
+  {
+    "country": "SY",
+    "ipv4": 216,
+    "ipv6": 102
+  },
+  {
+    "country": "SZ",
+    "ipv4": 32,
+    "ipv6": 54
+  },
+  {
+    "country": "TC",
+    "ipv4": 13,
+    "ipv6": 42
+  },
+  {
+    "country": "TD",
+    "ipv4": 30,
+    "ipv6": 44
+  },
+  {
+    "country": "TF",
+    "ipv4": 1,
+    "ipv6": 27
+  },
+  {
+    "country": "TG",
+    "ipv4": 33,
+    "ipv6": 51
+  },
+  {
+    "country": "TH",
+    "ipv4": 2056,
+    "ipv6": 886
+  },
+  {
+    "country": "TJ",
+    "ipv4": 114,
+    "ipv6": 75
+  },
+  {
+    "country": "TK",
+    "ipv4": 11,
+    "ipv6": 37
+  },
+  {
+    "country": "TL",
+    "ipv4": 39,
+    "ipv6": 45
+  },
+  {
+    "country": "TM",
+    "ipv4": 30,
+    "ipv6": 45
+  },
+  {
+    "country": "TN",
+    "ipv4": 84,
+    "ipv6": 87
+  },
+  {
+    "country": "TO",
+    "ipv4": 19,
+    "ipv6": 41
+  },
+  {
+    "country": "TR",
+    "ipv4": 3975,
+    "ipv6": 1367
+  },
+  {
+    "country": "TT",
+    "ipv4": 68,
+    "ipv6": 77
+  },
+  {
+    "country": "TV",
+    "ipv4": 9,
+    "ipv6": 52
+  },
+  {
+    "country": "TW",
+    "ipv4": 1539,
+    "ipv6": 956
+  },
+  {
+    "country": "TZ",
+    "ipv4": 241,
+    "ipv6": 122
+  },
+  {
+    "country": "UA",
+    "ipv4": 3829,
+    "ipv6": 1119
+  },
+  {
+    "country": "UG",
+    "ipv4": 151,
+    "ipv6": 77
+  },
+  {
+    "country": "UK",
+    "ipv4": 46,
+    "ipv6": 3
+  },
+  {
+    "country": "UM",
+    "ipv4": 1,
+    "ipv6": 32
+  },
+  {
+    "country": "US",
+    "ipv4": 77691,
+    "ipv6": 118526
+  },
+  {
+    "country": "UY",
+    "ipv4": 103,
+    "ipv6": 111
+  },
+  {
+    "country": "UZ",
+    "ipv4": 383,
+    "ipv6": 122
+  },
+  {
+    "country": "VA",
+    "ipv4": 12,
+    "ipv6": 46
+  },
+  {
+    "country": "VC",
+    "ipv4": 15,
+    "ipv6": 39
+  },
+  {
+    "country": "VE",
+    "ipv4": 618,
+    "ipv6": 438
+  },
+  {
+    "country": "VG",
+    "ipv4": 114,
+    "ipv6": 113
+  },
+  {
+    "country": "VI",
+    "ipv4": 35,
+    "ipv6": 61
+  },
+  {
+    "country": "VN",
+    "ipv4": 1708,
+    "ipv6": 735
+  },
+  {
+    "country": "VU",
+    "ipv4": 28,
+    "ipv6": 50
+  },
+  {
+    "country": "WF",
+    "ipv4": 7,
+    "ipv6": 38
+  },
+  {
+    "country": "WS",
+    "ipv4": 26,
+    "ipv6": 40
+  },
+  {
+    "country": "XK",
+    "ipv4": 9,
+    "ipv6": 6
+  },
+  {
+    "country": "YE",
+    "ipv4": 66,
+    "ipv6": 80
+  },
+  {
+    "country": "YT",
+    "ipv4": 10,
+    "ipv6": 42
+  },
+  {
+    "country": "YU",
+    "ipv4": 2,
+    "ipv6": 0
+  },
+  {
+    "country": "ZA",
+    "ipv4": 2742,
+    "ipv6": 1130
+  },
+  {
+    "country": "ZM",
+    "ipv4": 70,
+    "ipv6": 61
+  },
+  {
+    "country": "ZW",
+    "ipv4": 109,
+    "ipv6": 79
+  }
+]

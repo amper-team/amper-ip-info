@@ -1,0 +1,13 @@
+{
+  "built_at": "2026-12-28T13:34:48.277Z",
+  "source": "amper-ipinfo-mmdb",
+  "family": "ipv4+ipv6",
+  "countries": 253,
+  "prefixes": 719564,
+  "sha256_mmdb": "fa17dede265df88ec581f42e3b62e050e094b95b34084f6ab30cd96a4e87c4c0",
+  "mmdb_url": "https://amper-ip.info/data/amper-ipinfo.mmdb.gz",
+  "site": "https://amper-ip.info",
+  "license": "CC-BY-4.0",
+  "prefixes_ipv4": 337573,
+  "prefixes_ipv6": 381991
+}
