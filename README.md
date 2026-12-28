@@ -15,7 +15,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
   <img src="https://img.shields.io/badge/updated-weekly-success" alt="Updated weekly">
   <img src="https://img.shields.io/badge/IPv4%20%2B%20IPv6-CIDR-informational" alt="IPv4 and IPv6 CIDR">
-  <a href="https://github.com/amper-team/amper-ip-info/stargazers"><img src="https://img.shields.io/github/stars/amper-team/amper-ip-info?style=flat" alt="GitHub stars"></a>
+  <a href="https://github.com/amper-team/amper-ip-info/stargazers"><img src="https://img.shields.io/github/stars/amper-team/amper-ip-info?style=flat&amp;v=20261228" alt="GitHub stars"></a>
 </p>
 
 <p align="center">
